@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "435a2795-6061-817c-9dc4-d58e6ffb1a68",
+    "text": "Ask me, \"What will you do differently next semester?\" That question helps me plan.",
+    "format": "square",
+    "label": "Dear Mom"
+  },
+  {
+    "id": "435a2795-6061-81d1-ab86-c71ebdf447e3",
+    "text": "A real scholarship gives you money. It doesn't ask for yours.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "435a2795-6061-81cb-b783-dc7c39595d04",
+    "text": "She's a young woman from Madagascar with a physical disability who finished her master's in law.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "435a2795-6061-8136-8aac-ff59821f3fc5",
+    "text": "What's one thing you wish someone had told you when you were my age?",
+    "format": "square",
+    "label": "Dear Mom"
+  },
+  {
+    "id": "435a2795-6061-8131-8e10-f716c63a35b3",
+    "text": "If you know a student who reads a lot of research papers, send them this.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "435a2795-6061-8133-a8ba-e974c9cb47ff",
+    "text": "I'm applying to more than 40 academic jobs this season, and they all live in one Notion board.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "435a2795-6061-81b9-b4e8-c414d2897c1c",
+    "text": "Scammers don't target naive people. They target ambition.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "435a2795-6061-81d1-be17-fb0c48728aa5",
+    "text": "Reflecting this way makes the lesson stick. It feels like time-traveling back to that moment and seeing it from a new angle.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  }
+]
