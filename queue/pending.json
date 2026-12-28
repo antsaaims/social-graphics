@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "441a2795-6061-8125-ad52-e80ebc64d6e8",
+    "text": "One of the main reasons people don't help you is not that they don't care.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "441a2795-6061-8169-b1ad-f3c0b3b0f79a",
+    "text": "If you want to ask me something, ask me if I feel rested yet.",
+    "format": "square",
+    "label": "Dear Mom"
+  },
+  {
+    "id": "441a2795-6061-81a1-aede-e62021345836",
+    "text": "Have you ever applied for something you didn't really want?",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "441a2795-6061-8152-a3f7-c23afd828051",
+    "text": "Who taught you how to apply for a job?",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "441a2795-6061-81ca-9d8f-ce2e1f8e4449",
+    "text": "What are you collecting now for the job you want later?",
+    "format": "square",
+    "label": "The Student Success Journey"
+  },
+  {
+    "id": "441a2795-6061-81c6-a3fc-c5007a4f5c53",
+    "text": "Your CV should have more than one version.",
+    "format": "square",
+    "label": "The Student Success Journey"
+  }
+]
